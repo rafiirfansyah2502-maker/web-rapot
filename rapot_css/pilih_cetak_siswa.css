@@ -1,0 +1,80 @@
+/* body buat background halaman */
+body {
+    font-family: Arial; /* font simpel biar enak dibaca */
+    background: #f1f5f9; /* warna abu soft biar ga silau */
+}
+
+/* container buat bungkus isi */
+.container {
+    width: 80%; /* lebar halaman */
+    margin: 40px auto; /* auto = tengah */
+}
+
+/* judul */
+h2 {
+    text-align: center; /* teks di tengah */
+    margin-bottom: 20px; /* jarak ke bawah */
+}
+
+/* tabel utama */
+.tabel {
+    width: 100%; /* full lebar */
+    border-collapse: collapse; /* biar garis nyatu */
+    background: white; /* warna putih */
+    border-radius: 10px; /* sudut agak bulat */
+    overflow: hidden; /* biar ga keluar */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+    /* bayangan biar keliatan modern */
+}
+
+/* bagian header */
+.tabel thead {
+    background: #919eb154; /* warna biru */
+    color: black; /* tulisan putih */
+}
+
+/* header + isi */
+.tabel th, .tabel td {
+    padding: 12px; /* jarak isi */
+    text-align: center; /* posisi tengah */
+}
+
+/* garis bawah tiap baris */
+.tabel td {
+    border-bottom: 1px solid #ddd; /* garis tipis */
+}
+
+/* efek hover */
+.tabel tr:hover {
+    background: #f8fafc; 
+    /* pas mouse ke baris, warnanya berubah dikit */
+}
+
+/* tombol cetak */
+.btn {
+    background: #22c55e; /* hijau */
+    color: white; /* teks putih */
+    padding: 6px 12px; /* ukuran tombol */
+    border-radius: 6px; /* sudut bulat */
+    text-decoration: none; /* ilangin garis link */
+}
+
+
+/* tombol kembali */
+.btn-back {
+    display: inline-block; /* biar kaya tombol */
+    margin-bottom: 15px; /* jarak bawah */
+    padding: 8px 14px; /* ukuran tombol */
+    background: #e2e8f0; /* warna abu soft */
+    color: #1e293b; /* warna teks */
+    text-decoration: none; /* hilangin garis link */
+    border-radius: 8px; /* biar rounded */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* bayangan */
+    transition: 0.2s; /* efek halus */
+}
+
+/* efek pas di hover */
+.btn-back:hover {
+    background: #cbd5e1; /* sedikit lebih gelap */
+    transform: translateY(-2px); /* naik dikit */
+}

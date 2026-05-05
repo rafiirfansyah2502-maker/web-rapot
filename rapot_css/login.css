@@ -1,0 +1,98 @@
+/* bagian dasar halaman */
+body {
+    margin: 0; /* ngilangin jarak default browser biar full rapih */
+    font-family: 'Poppins', sans-serif; /* font biar keliatan modern */
+
+    background: #f4f7fb; /* warna utama, nyambung sama dashboard */
+}
+
+/* pembungkus biar login di tengah */
+.login-wrapper {
+    display: flex; /* aktifin flex biar gampang ngatur posisi */
+    justify-content: center; /* tengah horizontal */
+    align-items: center; /* tengah vertikal */
+    height: 100vh; /* tinggi full layar */
+
+    background: linear-gradient(to right, #f4f7fb, #e9f1ff); 
+    /* gradasi tipis biar ga flat tapi tetep kalem */
+}
+
+/* kotak login utama */
+.login-card {
+    width: 100%; /* lebar fleksibel */
+    max-width: 380px; /* batas maksimal biar ga kegedean */
+    padding: 30px; /* jarak isi ke pinggir */
+
+    border-radius: 15px; /* sudut biar halus */
+
+    background: white; /* warna card biar kontras sama background */
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.659); 
+    /* bayangan, bikin efek ngangkat dari background */
+
+    transition: 0.2s; /* biar efek hover halus */
+}
+
+/* efek pas disentuh */
+.login-card:hover {
+    transform: translateY(-2px); 
+    /* card naik dikit biar ada interaksi */
+}
+
+/* icon atas */
+.login-icon {
+    text-align: center; /* posisi tengah */
+    font-size: 40px; /* ukuran icon */
+    color: #0d6efd; /* warna biru biar standout */
+    margin-bottom: 10px; /* jarak ke bawah */
+}
+
+/* pembungkus input password */
+.password-box {
+    position: relative; 
+    /* biar icon mata bisa nempel di dalam input */
+}
+
+/* icon mata */
+.toggle-password {
+    position: absolute; /* posisi bebas dalam box */
+    right: 10px; /* nempel kanan */
+    top: 50%; /* posisi tengah */
+    transform: translateY(-50%); /* benerin posisi tengah */
+    cursor: pointer; /* jadi bisa diklik */
+    color: #888; /* warna default abu */
+}
+
+/* efek hover icon */
+.toggle-password:hover {
+    color: #4facfe; /* berubah warna biar keliatan interaktif */
+}
+
+/* tombol login */
+.btn-login {
+    background: #0d6efd; /* warna utama tombol */
+    border: none; /* ilangin garis default */
+    color: white; /* teks putih */
+    font-weight: 500; /* agak tebel biar jelas */
+}
+
+/* hover tombol */
+.btn-login:hover {
+    background: #0d6efd; 
+    /* tetep sama biar ga terlalu rame, clean style */
+}
+
+/* efek goyang kalau error */
+.shake {
+    animation: shake 0.4s; 
+    /* jalanin animasi goyang */
+}
+
+/* pola gerakan goyang */
+@keyframes shake {
+    0% { transform: translateX(0); } /* posisi awal */
+    25% { transform: translateX(-4px); } /* geser kiri */
+    50% { transform: translateX(4px); } /* geser kanan */
+    75% { transform: translateX(-4px); } /* kiri lagi */
+    100% { transform: translateX(0); } /* balik normal */
+}

@@ -1,0 +1,107 @@
+/* BODY */
+body {
+    margin: 0; /* hapus jarak default browser biar layout nempel ke pinggir */
+    font-family: 'Poppins', sans-serif; /* ngatur jenis font biar keliatan modern & enak dibaca */
+    background: #f4f7fb; /* ngasih warna background abu muda biar ga sakit mata */
+}
+
+
+/* CONTAINER FORM */
+.container {
+    max-width: 400px; /* ngebatesin lebar maksimal form biar ga kepanjangan */
+    margin: 80px auto; /* 80px atas bawah, auto kiri kanan → bikin posisi ke tengah */
+}
+
+
+/* CARD */
+.card {
+    background: white; /* warna putih buat kotak form */
+    padding: 25px; /* jarak isi ke pinggir biar ga mepet */
+    border-radius: 15px; /* bikin sudut kotak jadi halus (rounded) */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); /* bayangan biar keliatan ngangkat (modern) */
+}
+
+
+/* JUDUL */
+h2 {
+    text-align: center; /* teks jadi rata tengah */
+    margin-bottom: 20px; /* jarak bawah dari judul ke form */
+    color: #333; /* warna teks abu gelap biar enak diliat */
+}
+
+
+/* LABEL */
+label {
+    display: block; /* bikin label turun ke bawah (ga sejajar samping) */
+    margin-bottom: 5px; /* jarak ke input di bawahnya */
+    color: #555; /* warna abu */
+    font-size: 14px; /* ukuran teks label */
+}
+
+
+/* INPUT */
+input {
+    width: 100%; /* lebar input full mengikuti container */
+    padding: 10px; /* ruang dalam biar enak diketik */
+    margin-bottom: 15px; /* jarak antar input */
+    border: 1px solid #ddd; /* garis tipis di sekitar input */
+    border-radius: 8px; /* sudut input dibuletin */
+    outline: none; /* hapus garis biru default saat diklik */
+}
+
+
+/* FOCUS INPUT (EFEK SAAT DIKLIK) */
+input:focus {
+    border-color: #3b82f6; /* warna garis jadi biru saat aktif */
+    box-shadow: 0 0 5px rgba(59,130,246,0.5); /* efek glow/bayang biru biar keliatan aktif */
+}
+
+
+/* WRAPPER BUTTON */
+.btn-group {
+    display: flex; /* bikin tombol sejajar (horizontal) */
+    justify-content: space-between; /* tombol kiri & kanan (pisah ujung) */
+}
+
+
+/* TOMBOL SIMPAN */
+.btn-simpan {
+    background: #0ea5e9; /* warna hijau (identik dengan simpan/sukses) */
+    color: white; /* warna teks putih biar kontras */
+    padding: 10px 15px; /* ukuran tombol */
+    border: none; /* hapus garis default tombol */
+    border-radius: 8px; /* sudut halus */
+    cursor: pointer; /* cursor jadi tangan saat diarahkan */
+}
+
+
+/* TOMBOL KEMBALI */
+.btn-kembali {
+     background: #e2e8f0; /* abu */
+    color: #1e293b; /* teks */
+    padding: 8px 16px; /* ukuran */
+    border-radius: 8px; /* halus */
+    text-decoration: none; /* hilang garis */
+}
+
+
+/* HOVER (EFEK SAAT DIARAHKAN) */
+.btn-simpan:hover {
+    background: #0ea5e9; /* warna hijau jadi lebih gelap saat hover */
+}
+
+.btn-kembali:hover {
+    background: #4b55635d; /* warna abu jadi lebih gelap saat hover */
+}
+
+.container {
+    max-width: 500px; /* lebar form */
+    margin: 80px auto; /* tengah */
+}
+
+.card {
+    background: white; /* warna card */
+    padding: 25px; /* ruang dalam */
+    border-radius: 15px; /* sudut halus */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* bayangan */
+}

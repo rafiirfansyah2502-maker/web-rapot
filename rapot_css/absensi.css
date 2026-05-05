@@ -1,0 +1,203 @@
+/* BODY UTAMA */
+body {
+    margin: 0; /* buang jarak default dari browser */
+    font-family: 'Poppins', sans-serif; /* font biar keliatan modern */
+    background: #f4f7fb; /* warna background abu muda biar adem */
+}
+
+
+/* CONTAINER UTAMA */
+.container {
+    max-width: 650px; /* lebar maksimal halaman */
+    margin: 60px auto; /* tengah horizontal + jarak atas */
+}
+
+
+/* CARD FORM DAN TABEL */
+.form-card {
+    background: white; /* warna putih biar kontras */
+    padding: 25px; /* ruang dalam biar ga mepet */
+    border-radius: 15px; /* sudut dibuletin biar modern */
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15); 
+    /* bayangan biar keliatan ngangkat */
+
+    transition: 0.3s; /* animasi halus */
+}
+
+
+/* EFEK PAS DIHOVER */
+.form-card:hover {
+    transform: translateY(-3px); /* card naik dikit */
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2); /* bayangan makin dalam */
+}
+
+
+/* JUDUL */
+h2 {
+    text-align: center; /* teks ke tengah */
+    color: #2c3e50; /* warna biru */
+    margin-bottom: 20px; /* jarak bawah */
+}
+
+
+/* LABEL */
+label {
+    display: block; /* biar turun ke bawah */
+    margin-top: 10px; /* jarak antar label */
+    font-weight: 500; /* sedikit tebal */
+}
+
+
+/* INPUT DAN SELECT */
+input,
+select {
+    width: 100%; /* lebar full */
+    padding: 10px; /* ruang dalam */
+    margin-top: 5px; /* jarak dari label */
+
+    border-radius: 8px; /* sudut halus */
+    border: 1px solid #ccc; /* garis abu */
+
+    font-size: 14px; /* ukuran teks */
+
+    transition: 0.2s; /* animasi halus */
+}
+
+
+/* KHUSUS SELECT */
+select {
+    appearance: none; /* hilangin style default browser */
+    background: white; /* warna sama kayak input */
+}
+
+
+/* EFEK PAS DIKLIK */
+input:focus,
+select:focus {
+    border-color: #073fe7; /* jadi biru */
+
+    box-shadow: 0 0 0 3px rgba(7,63,231,0.15); 
+    /* efek glow biru */
+
+    outline: none; /* hilangin garis aneh default */
+}
+
+
+/* PEMBUNGKUS TOMBOL */
+.btn-group {
+    display: flex; /* biar sejajar */
+    justify-content: space-between; /* kiri kanan */
+    margin-top: 15px; /* jarak atas */
+}
+
+
+/* TOMBOL KEMBALI */
+.btn-back {
+    background: #eee; /* warna abu */
+    padding: 10px 15px; /* ruang dalam */
+    border-radius: 8px; /* sudut halus */
+
+    text-decoration: none; /* hilangin garis link */
+    color: #333; /* warna teks */
+
+    transition: 0.2s; /* animasi */
+}
+
+
+/* HOVER KEMBALI */
+.btn-back:hover {
+    background: #ddd; /* lebih gelap dikit */
+}
+
+
+/* TOMBOL SIMPAN */
+.btn-submit {
+    background: #38bdf8; /* warna biru */
+    color: white; /* teks putih */
+    border: none; /* hilangin border */
+    padding: 10px 20px; /* ruang dalam */
+    border-radius: 8px; /* sudut halus */
+    cursor: pointer; /* jadi tangan */
+    transition: 0.2s; /* animasi */
+}
+
+/* HOVER SIMPAN */
+.btn-submit:hover {
+    background: #0d6efd; /* biru lebih gelap */
+}
+
+/* NOTIF BERHASIL */
+.alert-success {
+    background: #d4edda; /* hijau muda */
+    color: #155724; /* teks hijau tua */
+    padding: 10px; /* ruang dalam */
+    border-radius: 8px; /* sudut halus */
+    margin-bottom: 15px; /* jarak bawah */
+}
+
+/* TABEL */
+table {
+    border-collapse: collapse; /* biar garis nyatu */
+    width: 100%; /* full lebar */
+}
+
+/* HEADER TABEL */
+th {
+    background: linear-gradient(90deg, #919eb154, #919eb154);
+    color: black; /* teks putih */
+}
+
+
+/* ISI TABEL */
+td, th {
+    padding: 10px; /* ruang dalam */
+    text-align: center; /* rata tengah */
+}
+
+
+/* WARNA SELANG SELING */
+tr:nth-child(even) {
+    background: #f9f9f9; /* abu tipis */
+}
+
+
+/* TOMBOL EDIT */
+.btn-edit {
+    background: #16a34a; /* warna oren */
+    color: white; /* teks putih */
+
+    padding: 5px 10px; /* ruang dalam */
+    border-radius: 6px; /* sudut halus */
+
+    text-decoration: none; /* hilangin garis */
+    margin-right: 5px; /* jarak kanan */
+
+    transition: 0.2s; /* animasi */
+}
+
+
+/* HOVER EDIT */
+.btn-edit:hover {
+    background: #16a34a; /* lebih gelap */
+}
+
+
+/* TOMBOL HAPUS */
+.btn-delete {
+    background: red; /* warna merah */
+    color: white; /* teks putih */
+
+    padding: 5px 10px; /* ruang dalam */
+    border-radius: 6px; /* sudut halus */
+
+    text-decoration: none; /* hilangin garis */
+
+    transition: 0.2s; /* animasi */
+}
+
+
+/* HOVER HAPUS */
+.btn-delete:hover {
+    background: darkred; /* lebih gelap */
+}

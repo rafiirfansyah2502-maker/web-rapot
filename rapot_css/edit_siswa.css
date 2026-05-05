@@ -1,0 +1,66 @@
+/* kotak form */
+.container {
+    width: 400px; /* lebar */
+    margin: 80px auto; /* tengah */
+    background: white; /* bg putih */
+    padding: 25px; /* jarak dalam */
+    border-radius: 12px; /* biar ga kaku */
+    box-shadow: 0 10px 25px rgba(38, 32, 197, 0.962); /* bayangan */
+    font-family: 'Poppins', sans-serif; /* font */
+}
+
+/* judul */
+h2 {
+    text-align: center; /* tengah */
+    margin-bottom: 20px; /* jarak */
+}
+
+/* label */
+label {
+    display: block; /* turun */
+    margin-top: 10px; /* jarak */
+}
+
+/* input */
+input, select {
+    width: 100%; /* full */
+    padding: 10px; /* isi */
+    margin-top: 5px; /* jarak */
+    border-radius: 6px; /* halus */
+    border: 1px solid #ccc; /* garis */
+}
+
+/* tempat tombol */
+.form-action {
+    display: flex; /* sejajar */
+    justify-content: space-between; /* kiri kanan */
+    margin-top: 20px; /* jarak */
+}
+
+/* tombol update */
+button {
+    padding: 10px 16px; /* ukuran */
+    background: #0d6efd; /* biru */
+    color: white; /* teks */
+    border: none; /* no border */
+    border-radius: 8px; /* halus */
+}
+
+/* hover update */
+button:hover {
+    background: #0b5ed7; /* lebih gelap */
+}
+
+/* tombol kembali */
+.btn-back {
+    background: #e2e8f0; /* abu */
+    color: #1e293b; /* teks */
+    padding: 10px 16px; /* ukuran */
+    border-radius: 8px; /* halus */
+    text-decoration: none; /* no garis */
+}
+
+/* hover kembali */
+.btn-back:hover {
+    background: #cbd5e1; /* lebih gelap */
+}

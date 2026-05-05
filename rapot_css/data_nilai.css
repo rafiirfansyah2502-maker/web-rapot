@@ -1,0 +1,134 @@
+/* reset biar ga aneh */
+* {
+    margin: 0; /* ilangin jarak default */
+    padding: 0;
+    box-sizing: border-box; /* ukuran aman */
+}
+
+/* body */
+body {
+    font-family: 'Poppins', sans-serif; /* font keren */
+    background: linear-gradient(135deg, #f1f5f9, #e2e8f0); /* bg soft */
+}
+
+/* container */
+.container {
+    width: 90%; /* lebar */
+    max-width: 900px; /* batas */
+    margin: 50px auto; /* tengah */
+}
+
+/* judul */
+h2 {
+    text-align: center; /* tengah */
+    margin-bottom: 10px;
+}
+
+/* info siswa */
+.info {
+    text-align: center; /* tengah */
+    margin-bottom: 20px;
+    color: #475569;
+}
+
+/* card */
+.table-box {
+    background: white; /* putih */
+    padding: 20px;
+    border-radius: 12px; /* rounded */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* bayangan */
+}
+
+/* tabel */
+table {
+    width: 100%; /* full */
+    border-collapse: collapse; /* rapi */
+}
+
+/* header */
+th {
+    background: linear-gradient(90deg, #919eb154, #919eb154);
+    color: #555; /* teks abu gelap */
+
+    font-weight: 600; /* agak tebel */
+    text-align: left; /* rata kiri biar clean */
+
+    padding: 14px; /* biar lega */
+    border-bottom: 1px solid #ddd; /* garis bawah tipis */
+}
+
+/* isi */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0; /* garis */
+}
+
+/* hover */
+tr:hover {
+    background: #f8fafc; /* efek hover */
+}
+
+/* nomor */
+td:first-child {
+    color: #64748b;
+}
+
+/* nilai merah */
+.nilai-merah {
+    color: red; /* merah */
+    font-weight: bold;
+}
+
+/* tombol kembali */
+.btn-back {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: #4d638354;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: #27303f;
+}
+
+/* hover */
+.btn-back:hover {
+    background: #cbd5e1;
+}
+
+/* TOMBOL AKSI (biar ga nempel) */
+td a {
+    display: inline-block; /* biar bisa dikasih padding */
+    margin: 2px; /* jarak antar tombol */
+    font-size: 12px; /* ukuran kecil biar pas */
+}
+
+
+/* TOMBOL EDIT */
+.btn-edit {
+    background: #22c55e; /* hijau (aksi edit) */
+    color: white; /* teks putih */
+    padding: 6px 12px; /* ukuran tombol */
+    border-radius: 6px; /* sudut halus */
+    text-decoration: none; /* hilangin garis */
+}
+
+
+/* TOMBOL HAPUS */
+.btn-hapus {
+    background: #ef4444; /* merah (aksi bahaya) */
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+
+/* HOVER EFFECT */
+.btn-edit:hover {
+    background: #16a34a; /* lebih gelap pas disentuh */
+}
+
+.btn-hapus:hover {
+    background: #dc2626; /* lebih gelap */
+}
+

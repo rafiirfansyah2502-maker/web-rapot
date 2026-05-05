@@ -1,0 +1,156 @@
+/* 1. RESET (biar tampilan ga beda tiap browser) */
+* {
+    margin: 0; /* hapus jarak bawaan */
+    padding: 0; /* hapus padding bawaan */
+    box-sizing: border-box; /* biar ukuran stabil */
+}
+
+/* 2. BODY (tampilan dasar web) */
+body {
+    font-family: 'Poppins', sans-serif; /* font biar modern */
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0); /* background soft */
+    color: #1e293b; /* warna teks utama */
+}
+
+/* 3. CONTAINER (bungkus isi biar di tengah) */
+.container {
+    width: 90%; /* lebar ga full */
+    max-width: 1000px; /* batas maksimal */
+    margin: 50px auto; /* posisi tengah */
+}
+
+/* 4. HEADER (judul halaman) */
+.header {
+    text-align: center; /* judul ke tengah */
+    margin-bottom: 25px; /* jarak ke bawah */
+}
+
+.header h1 {
+    font-size: 36px; /* biar keliatan penting */
+}
+
+.header p {
+    font-size: 14px; /* teks kecil */
+    color: #64748b; /* warna abu */
+}
+
+/* 5. TOP ACTION (tombol atas) */
+.top-action {
+    display: flex; /* biar tombol sejajar */
+    justify-content: space-between; /* kiri & kanan */
+    margin-bottom: 20px; /* jarak ke tabel */
+    
+}
+
+/* 6. BUTTON TAMBAH  */
+.btn {
+    background: #38bdf8; /* warna biru */
+    color: white; /* teks putih */
+    padding: 10px 18px; /* ukuran tombol */
+    border-radius: 8px; /* sudut halus */
+    text-decoration: none; /* hilang garis link */
+    text-align: center;
+}
+
+.btn:hover {
+    background: #0ea5e9; /* efek hover */
+}
+
+/* 7. BUTTON DASHBOARD (aksi biasa) */
+.btn-secondary {
+    background: #e2e8f0; /* abu */
+    color: #1e293b; /* teks */
+    padding: 8px 16px; /* ukuran */
+    border-radius: 8px; /* halus */
+    text-decoration: none; /* hilang garis */
+}
+
+.btn-secondary:hover {
+    background: #cbd5e1; /* hover */
+}
+
+/* 8. TABLE WRAPPER (biar tabel jadi card) */
+.table-wrapper {
+    background: white; /* putih bersih */
+    padding: 20px; /* ruang dalam */
+    border-radius: 15px; /* sudut bulat */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); /* efek bayangan */
+}
+
+/* 9. TABLE (struktur tabel) */
+.modern-table {
+    width: 100%; /* full lebar */
+    border-collapse: collapse; /* biar rapet */
+}
+
+/* 10. HEADER TABLE (judul kolom) */
+.modern-table thead {
+   background: linear-gradient(90deg, #919eb154, #919eb154);
+}
+
+.modern-table th {
+    padding: 12px; /* jarak isi */
+    text-align: left; /* default kiri */
+}
+
+/* 11. ISI TABLE */
+.modern-table td {
+    padding: 12px; /* biar ga sempit */
+    border-bottom: 1px solid #e2e8f0; /* garis pembatas */
+}
+
+/* 12. HOVER ROW */
+.modern-table tr:hover {
+    background: #f8fafc; /* efek pas disentuh */
+}
+
+/* 13. KOLOM KHUSUS */
+.modern-table td:first-child {
+    color: #64748b; /* nomor dibikin abu */
+}
+
+.modern-table td:nth-child(3) {
+    font-weight: 500; /* nama dibikin tebel */
+}
+
+/* 14. KOLOM AKSI (tombol edit & hapus) */
+.modern-table th:last-child,
+.modern-table td:last-child {
+    text-align: center; /* biar tengah */
+    vertical-align: middle; /* tengah atas bawah */
+    white-space: nowrap; /* tombol ga turun */
+}
+
+/* 15. BUTTON EDIT */
+.btn-edit {
+    background: #22c55e; /* hijau = edit */
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-block;
+    min-width: 65px; /* biar sama */
+}
+
+.btn-edit:hover {
+    background: #16a34a;
+}
+
+/* 16. BUTTON DELETE */
+.btn-delete {
+    background: #ef4444; /* warna merah hapus */
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-block;
+    min-width: 65px;
+    margin-left: 5px; /* jarak */
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+}
+

@@ -1,0 +1,93 @@
+/* background halaman */
+body {
+    font-family: Arial, sans-serif; /* biar teks kebaca */
+    background: #f2f2f2; /* bg biar ga polos */
+}
+
+/* card form */
+.card-form {
+    width: 400px; /* batas lebar form */
+    margin: 50px auto; /* biar di tengah */
+    background: white; /* biar kontras */
+    padding: 25px; /* ruang isi */
+    border-radius: 12px; /* biar halus */
+    box-shadow: 0 10px 25px rgba(10, 20, 33, 0.747); /* biar keliatan naik */
+}
+
+/* judul */
+h2 {
+    text-align: center; /* biar fokus ke tengah */
+    margin-bottom: 20px; /* jarak ke form */
+}
+
+/* label */
+label {
+    font-weight: bold; /* biar jelas */
+    display: block; /* biar turun */
+    margin-bottom: 5px; /* jarak ke input */
+}
+
+/* input & select */
+input, select {
+    width: 100%; /* biar full */
+    padding: 10px; /* biar enak diketik */
+    border-radius: 8px; /* halus */
+    border: 1px solid #ccc; /* garis tipis */
+    margin-bottom: 15px; /* jarak antar field */
+    outline: none; /* ilang garis default */
+}
+
+/* efek pas diklik */
+input:focus, select:focus {
+    border-color: #0d6efd; /* tanda aktif */
+    box-shadow: 0 0 0 3px rgba(13,110,253,0.2); /* biar keliatan dipilih */
+}
+
+/* wadah tombol */
+.form-action {
+    display: flex; /* biar sejajar */
+    justify-content: space-between; /* kiri kanan */
+    gap: 10px; /* jarak antar tombol */
+}
+
+/* tombol kembali */
+.btn-back {
+    flex: 1; /* biar sama besar */
+    text-align: center; /* teks ke tengah */
+    background: #e2e8f0; /* warna netral */
+    color: #1e293b;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none; /* ilang garis link */
+}
+
+/* hover kembali */
+.btn-back:hover {
+    background: #cbd5e1; /* kasih efek pas disentuh */
+}
+
+/* tombol simpan */
+.btn-submit {
+    flex: 1; /* biar sejajar sama balik */
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #38bdf8, #38bdf8); /* biar keliatan penting */
+    color: white;
+    background: #38bdf8; 
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(13,110,253,0.3); /* efek naik */
+    transition: 0.2s;
+    text-align: center;
+}
+
+/* hover simpan */
+.btn-submit:hover {
+    transform: translateY(-2px); /* naik dikit */
+    box-shadow: 0 8px 20px rgba(13,110,253,0.4); /* lebih jelas */
+}
+
+.header h1 {
+    font-size: 36px; /* biar keliatan penting */
+}
